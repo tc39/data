@@ -429,6 +429,11 @@
     "name": "Claude Pache",
     "github": "claudepache"
   },
+  "CPR": {
+    "name": "Caitlin Potter",
+    "github": "caitp",
+    "affiliation": "Igalia"
+  },
   "CSN": {
     "name": "Clark Sampson"
   },
@@ -1631,6 +1636,11 @@
   "MS": {
     "name": "Matt Sweeney",
     "github": "msweeney"
+  },
+  "MSG": {
+    "name": "Ms2ger",
+    "github": "Ms2ger",
+    "affiliation": "Igalia"
   },
   "MSL": {
     "name": "Mike Samuel",
