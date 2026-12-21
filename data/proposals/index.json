@@ -281,6 +281,9 @@
       {
         "date": "2026-07-20",
         "notesUrl": "https://github.com/tc39/notes/blob/HEAD/meetings/2026-07/july-20.md#import-defer-stage-3-updates"
+      },
+      {
+        "date": "2026-11-30"
       }
     ],
     "test262": {
@@ -382,7 +385,7 @@
     "name": "Import Text",
     "url": "https://github.com/tc39/proposal-import-text",
     "specification": "ECMA-262",
-    "stage": "3",
+    "stage": "4",
     "authors": [
       {
         "kind": "delegate",
@@ -403,6 +406,9 @@
       {
         "date": "2026-03-11",
         "notesUrl": "https://github.com/tc39/notes/blob/HEAD/meetings/2026-03/march-11.md#import-text-for-stage-27-or-3"
+      },
+      {
+        "date": "2026-12-01"
       }
     ],
     "test262": {
@@ -419,7 +425,8 @@
         "kind": "delegate",
         "abbreviation": "NRO"
       }
-    ]
+    ],
+    "expectedPublicationYear": 2027
   },
   {
     "id": "iterator-chunking",
@@ -1200,6 +1207,9 @@
       },
       {
         "date": "2026-10-01"
+      },
+      {
+        "date": "2026-12-01"
       }
     ],
     "stage27Reviewers": [
@@ -1283,6 +1293,9 @@
       {
         "date": "2025-07-29",
         "notesUrl": "https://github.com/tc39/notes/blob/HEAD/meetings/2025-07/july-29.md#immutable-arraybuffer-for-stage-3"
+      },
+      {
+        "date": "2026-12-01"
       }
     ],
     "stage27Reviewers": [
@@ -1298,7 +1311,12 @@
         "kind": "delegate",
         "abbreviation": "JHD"
       }
-    ]
+    ],
+    "test262": {
+      "hasTests": true,
+      "featureFlag": "immutable-arraybuffer",
+      "url": "https://github.com/tc39/test262/search?l=JavaScript&q=immutable-arraybuffer"
+    }
   },
   {
     "id": "import-buffer",
@@ -1975,6 +1993,9 @@
       },
       {
         "date": "2026-09-30"
+      },
+      {
+        "date": "2026-12-01"
       }
     ],
     "stage27Reviewers": [
@@ -2549,6 +2570,9 @@
       },
       {
         "date": "2026-09-30"
+      },
+      {
+        "date": "2026-11-30"
       }
     ],
     "stage27Reviewers": [
@@ -2814,7 +2838,7 @@
   },
   {
     "id": "thenable-curtailment",
-    "name": "Curtailing the power of \"Thenables\"",
+    "name": "Thenable Curtailment",
     "url": "https://github.com/tc39/proposal-thenable-curtailment",
     "specification": "ECMA-262",
     "stage": "3",
@@ -2857,6 +2881,9 @@
       },
       {
         "date": "2026-09-30"
+      },
+      {
+        "date": "2026-11-30"
       }
     ],
     "stage27Reviewers": [
@@ -2966,6 +2993,9 @@
       {
         "date": "2026-07-22",
         "notesUrl": "https://github.com/tc39/notes/blob/HEAD/meetings/2026-07/july-22.md#call-for-stage-2-reviewers-for-error-code-property"
+      },
+      {
+        "date": "2026-12-01"
       }
     ],
     "stage27Reviewers": [
@@ -2977,14 +3007,19 @@
         "kind": "delegate",
         "abbreviation": "RGN"
       }
-    ]
+    ],
+    "test262": {
+      "hasTests": true,
+      "featureFlag": "error-code",
+      "url": "https://github.com/tc39/test262/pull/5089"
+    }
   },
   {
     "id": "fma",
     "name": "Fused Multiply-Add",
     "url": "https://github.com/tc39/proposal-fma",
     "specification": "ECMA-262",
-    "stage": "2",
+    "stage": "2.7",
     "authors": [
       {
         "kind": "delegate",
@@ -3001,6 +3036,9 @@
       {
         "date": "2026-07-22",
         "notesUrl": "https://github.com/tc39/notes/blob/HEAD/meetings/2026-07/july-22.md#fused-multiply-add-for-stage-1-or-2"
+      },
+      {
+        "date": "2026-12-01"
       }
     ],
     "stage27Reviewers": [
@@ -3011,6 +3049,48 @@
       {
         "kind": "delegate",
         "abbreviation": "MF"
+      }
+    ]
+  },
+  {
+    "id": "popcount",
+    "name": "Bitwise Counting",
+    "url": "https://github.com/tc39/proposal-popcount",
+    "specification": "ECMA-262",
+    "stage": "2",
+    "authors": [
+      {
+        "kind": "delegate",
+        "abbreviation": "RGN"
+      },
+      {
+        "kind": "delegate",
+        "abbreviation": "JSC"
+      }
+    ],
+    "champions": [
+      {
+        "kind": "delegate",
+        "abbreviation": "RGN"
+      },
+      {
+        "kind": "delegate",
+        "abbreviation": "JSC"
+      }
+    ],
+    "presentations": [
+      {
+        "date": "2026-12-02"
+      }
+    ],
+    "stage27Reviewers": [
+      {
+        "kind": "delegate",
+        "abbreviation": "WH"
+      },
+      {
+        "kind": "delegate",
+        "abbreviation": "JHD"
       }
     ]
   },
@@ -3423,12 +3503,12 @@
         "notesUrl": "https://github.com/tc39/notes/blob/HEAD/meetings/2018-07/july-25.md#cancellation-update"
       }
     ],
-    "rationale": "subsumed by [AbortController](https://github.com/bakkot/structured-concurrency-for-js)"
+    "rationale": "subsumed by [AbortController](https://github.com/tc39/proposal-cancellation)"
   },
   {
     "id": "abort-controller",
     "name": "AbortController",
-    "url": "https://github.com/bakkot/structured-concurrency-for-js",
+    "url": "https://github.com/tc39/proposal-cancellation",
     "specification": "ECMA-262",
     "stage": "1",
     "authors": [
@@ -3440,12 +3520,26 @@
     "champions": [
       {
         "kind": "delegate",
+        "abbreviation": "RBN"
+      },
+      {
+        "kind": "delegate",
+        "abbreviation": "JSL"
+      },
+      {
+        "kind": "delegate",
         "abbreviation": "KG"
       }
     ],
     "presentations": [
       {
         "date": "2026-09-30"
+      },
+      {
+        "date": "2026-11-30"
+      },
+      {
+        "date": "2026-12-02"
       }
     ]
   },
@@ -6003,6 +6097,9 @@
       },
       {
         "date": "2026-09-30"
+      },
+      {
+        "date": "2026-12-01"
       }
     ],
     "stage27Reviewers": [
@@ -6667,6 +6764,54 @@
       {
         "date": "2026-07-22",
         "notesUrl": "https://github.com/tc39/notes/blob/HEAD/meetings/2026-07/july-22.md#linear-matching"
+      }
+    ]
+  },
+  {
+    "id": "iterator-transfer",
+    "name": "Iterator Transfer",
+    "url": "https://github.com/tc39/proposal-iterator-transfer",
+    "specification": "ECMA-262",
+    "stage": "1",
+    "authors": [
+      {
+        "kind": "delegate",
+        "abbreviation": "JSL"
+      }
+    ],
+    "champions": [
+      {
+        "kind": "delegate",
+        "abbreviation": "JSL"
+      }
+    ],
+    "presentations": [
+      {
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "id": "trim-chars",
+    "name": "Trim Specific Characters",
+    "url": "https://github.com/tc39/proposal-trim-chars",
+    "specification": "ECMA-262",
+    "stage": "1",
+    "authors": [
+      {
+        "kind": "delegate",
+        "abbreviation": "EAO"
+      }
+    ],
+    "champions": [
+      {
+        "kind": "delegate",
+        "abbreviation": "EAO"
+      }
+    ],
+    "presentations": [
+      {
+        "date": "2026-12-02"
       }
     ]
   },
@@ -13822,6 +13967,9 @@
       {
         "date": "2022-11-29",
         "notesUrl": "https://github.com/tc39/notes/blob/HEAD/meetings/2022-11/nov-29.md#eradisplay-option-for-intldatetimeformat"
+      },
+      {
+        "date": "2026-12-02"
       }
     ],
     "stage27Reviewers": [
@@ -14181,6 +14329,9 @@
       },
       {
         "date": "2026-09-29"
+      },
+      {
+        "date": "2026-12-02"
       }
     ],
     "stage27Reviewers": [
@@ -14249,6 +14400,30 @@
       {
         "date": "2026-07-22",
         "notesUrl": "https://github.com/tc39/notes/blob/HEAD/meetings/2026-07/july-22.md#intldatetimeformat-alignment-with-other-standards"
+      }
+    ]
+  },
+  {
+    "id": "intl-supported-time-zone-options",
+    "name": "Intl Supported Time Zone Options",
+    "url": "https://github.com/tc39/proposal-intl-supported-time-zone-options",
+    "specification": "ECMA-402",
+    "stage": "1",
+    "authors": [
+      {
+        "kind": "delegate",
+        "abbreviation": "SFC"
+      }
+    ],
+    "champions": [
+      {
+        "kind": "delegate",
+        "abbreviation": "SFC"
+      }
+    ],
+    "presentations": [
+      {
+        "date": "2026-12-02"
       }
     ]
   },
